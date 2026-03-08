@@ -1,0 +1,89 @@
+:root{
+    --Gold-500: hsl(31, 77%, 52%);
+    --Cyan-800: hsl(184, 100%, 22%);
+    --Green-950: hsl(179, 100%, 13%);
+}
+
+body{
+    font-size: 15px;
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    max-width: 920px;
+    border-radius: 8px;
+    overflow: hidden; 
+}
+
+.card {
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.card-orange { background-color: var(--Gold-500); }
+.card-teal   { background-color: var(--Cyan-800); }
+.card-dark   { background-color: var(--Green-950); }
+
+
+.big-shoulders-700 {
+  font-family: "Big Shoulders", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+.lexend-deca-400 {
+  font-family: "Lexend Deca", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2 {
+    font-family: 'Big Shoulders Display', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 40px;
+    color: azure;
+}
+
+p {
+    font-family: 'Lexend Deca', sans-serif;
+    font-size: 14px;
+    line-height: 1.6; 
+    margin-bottom: 80px;
+    color:azure
+}
+
+.btn {
+    background-color: azure;
+    color: var(--Gold-500);
+    border: 2px solid azure;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-family: 'Lexend Deca', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.card-orange .btn { color: var(--Gold-500); }
+
+.card-teal .btn { color: var(--Cyan-800); }
+
+.card-dark .btn { color: var(--Green-950); }
+
+.btn:hover {
+    background-color: transparent;
+    color: azure;
+}
